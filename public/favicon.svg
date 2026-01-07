@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#131921"/>
+  <text x="50" y="45" font-family="Arial Black, sans-serif" font-size="24" fill="white" text-anchor="middle">amaz</text>
+  <text x="72" y="45" font-family="Arial Black, sans-serif" font-size="24" fill="#ff9900" text-anchor="middle">one</text>
+  <path d="M20 65 Q50 85 80 65" stroke="#ff9900" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M70 58 L80 65 L72 72" stroke="#ff9900" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

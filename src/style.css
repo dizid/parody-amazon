@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* Custom CSS Variables */
+:root {
+  font-family: 'Amazon Ember', Arial, sans-serif;
+  --amazon-orange: #ff9900;
+  --amazon-dark: #131921;
+  --amazon-light-dark: #232f3e;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #e3e6e6;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Amazon-style button */
+.btn-amazon {
+  background: linear-gradient(to bottom, #fcd34d, #fbbf24);
+  border: 1px solid #f59e0b;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #111827;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-amazon:hover {
+  background: linear-gradient(to bottom, #fbbf24, #f59e0b);
+}
+
+.btn-amazon:active {
+  background: linear-gradient(to bottom, #f59e0b, #d97706);
+}
+
+.btn-amazon-orange {
+  background: linear-gradient(to bottom, #ff9900, #f97316);
+  border: 1px solid #ea580c;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: white;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-amazon-orange:hover {
+  background: linear-gradient(to bottom, #f97316, #ea580c);
+}
+
+/* Share button styles */
+.btn-share {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  color: white;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-share:hover {
+  transform: scale(1.05);
+}
+
+.btn-share:active {
+  transform: scale(0.95);
+}
+
+/* Parody banner animation */
+@keyframes slide {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-slide {
+  animation: slide 20s linear infinite;
+}
+
+/* Price strikethrough */
+.price-original {
+  color: #6b7280;
+  text-decoration: line-through;
+  font-size: 0.875rem;
+}
+
+.price-deal {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Product card hover */
+.product-card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+/* Custom theme colors */
+@theme {
+  --color-amazon-orange: #ff9900;
+  --color-amazon-dark: #131921;
+  --color-amazon-light-dark: #232f3e;
+  --color-amazon-blue: #146eb4;
+  --color-amazon-yellow: #febd69;
+  --color-parody-red: #ff0000;
+  --color-ridiculous-green: #00ff00;
+}

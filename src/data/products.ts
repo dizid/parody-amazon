@@ -1,0 +1,433 @@
+import type { Product } from '../types'
+
+export const products: Product[] = [
+  // ABSURDLY PRICED GARBAGE
+  {
+    id: 'rock-001',
+    name: 'Premium Artisanal Pebble (Ethically Sourced)',
+    description: 'Hand-selected from my driveway. Each pebble is unique and has its own personality. Comes with certificate of authenticity and a tiny sweater for cold days.',
+    price: 4999.99,
+    originalPrice: 89999.99,
+    image: 'https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=400',
+    category: 'Home & Kitchen Disasters',
+    reviews: 47293847,
+    rating: 4.8,
+    deliveryTime: 'Already in your pocket',
+    badges: ['Amazone Choice', 'Best Seller', 'Therapist Recommended'],
+    topReview: 'I named mine Gerald. We\'re very happy together.'
+  },
+  {
+    id: 'air-001',
+    name: 'Organic Free-Range Air (Single Breath)',
+    description: 'Premium oxygen molecules from the Swiss Alps. Gluten-free, vegan, and non-GMO. Each breath is individually counted and blessed by monks who have taken a vow of expensive tastes.',
+    price: 29.99,
+    originalPrice: 999.99,
+    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400',
+    category: 'Health & Personal Despair',
+    reviews: 892347,
+    rating: 5.0,
+    deliveryTime: '0.003 nanoseconds',
+    perUnit: 'per breath',
+    subscription: 'Subscribe & Breathe: $24.99/breath',
+    topReview: 'I\'ve been breathing for free like a PEASANT my whole life!'
+  },
+  {
+    id: 'nothing-001',
+    name: 'Literally Nothing',
+    description: 'This is not a joke. You are purchasing the concept of nothing. Box may or may not arrive. If it does, it will be empty. That\'s the point. Philosophy majors love this one.',
+    price: 149.99,
+    image: 'https://images.unsplash.com/photo-1586075574206-40dd39f1d3c0?w=400',
+    category: 'Philosophical Purchases',
+    reviews: 1,
+    rating: 5.0,
+    deliveryTime: 'Exists in a state of perpetual transit',
+    topReview: 'Nothing arrived. Exactly as described. Existentially satisfying.'
+  },
+  {
+    id: 'usb-001',
+    name: 'USB Extension Cord (47 Miles Long)',
+    description: 'Finally, a USB cord long enough. Perfect for when your outlet is in another city. Includes complimentary map and hiking boots.',
+    price: 12.99,
+    originalPrice: 47000000.00,
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400',
+    category: 'Existential Electronics',
+    reviews: 8472,
+    rating: 4.2,
+    deliveryTime: 'Delivered over 6 months, 1 mile at a time',
+    specifications: ['Length: 47.3 miles', 'Weight: 2.4 tons', 'Returns: Absolutely not'],
+    topReview: 'Now I can charge my phone from work while sitting at home!'
+  },
+  {
+    id: 'ladder-001',
+    name: 'Ladder to Success (Actual Ladder)',
+    description: 'We took the metaphor literally. It\'s just a ladder. Climb it. Does success await at the top? We legally cannot say yes, but we also won\'t say no.',
+    price: 999999.99,
+    image: 'https://images.unsplash.com/photo-1541123603104-512919d6a96c?w=400',
+    category: 'Self-Help That Doesn\'t',
+    reviews: 3,
+    rating: 2.0,
+    deliveryTime: 'When you\'re ready',
+    topReview: 'I climbed it. Still unsuccessful. But great cardio.'
+  },
+  {
+    id: 'water-001',
+    name: 'Dehydrated Water (Just Add Water)',
+    description: 'The ultimate in convenience! Simply add water to create... water. Great for camping, emergencies, or explaining to your therapist why you make these purchases.',
+    price: 15.99,
+    originalPrice: 45.99,
+    image: 'https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400',
+    category: 'Food & Beverage Confusion',
+    reviews: 234892,
+    rating: 4.9,
+    deliveryTime: '3 seconds (may require hydration)',
+    perUnit: 'makes 1 cup per 1 cup of water added',
+    badges: ['Gluten-free', 'Vegan', 'Water-free (until you add water)'],
+    topReview: 'Finally! I\'ve always wanted water but in a more expensive and complicated way.'
+  },
+  {
+    id: 'toast-001',
+    name: 'Pre-Chewed Gourmet Toast',
+    description: 'Skip the exhausting process of chewing! Our team of professional chewers has pre-masticated this artisanal sourdough for your convenience. Each piece is chewed exactly 32 times.',
+    price: 34.99,
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400',
+    category: 'Food & Beverage Confusion',
+    reviews: 12,
+    rating: 1.5,
+    deliveryTime: 'Still warm from the chewing',
+    warning: 'May contain enthusiasm from our chewing team',
+    topReview: 'My jaw has never been more relaxed. Disturbing but effective.'
+  },
+  {
+    id: 'umbrella-001',
+    name: 'Umbrella for Indoors',
+    description: 'Finally, protection from your ceiling. Never get dripped on by your own roof again. Also works as a conversation starter and friendship ender.',
+    price: 45.99,
+    originalPrice: 89.99,
+    image: 'https://images.unsplash.com/photo-1534309466160-70b22cc6252c?w=400',
+    category: 'Home & Kitchen Disasters',
+    reviews: 7382,
+    rating: 4.1,
+    deliveryTime: 'Before the next indoor rainstorm',
+    specifications: ['Size: Standard ceiling height', 'Material: Trust issues', 'Color: Paranoia Blue'],
+    topReview: 'My house doesn\'t leak but I feel so much safer now.'
+  },
+  {
+    id: 'mystery-001',
+    name: 'Mystery Box (Definitely Not Bees)',
+    description: 'What\'s inside? Could be anything! A gift card, a vintage coin, hopes and dreams, or [REDACTED]. We promise it\'s 100% certified bee-free.*',
+    price: 99.99,
+    image: 'https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?w=400',
+    category: 'Questionable Purchases',
+    reviews: 50000,
+    rating: 3.7,
+    deliveryTime: 'Buzzes into your life unexpectedly',
+    footnote: '*We cannot confirm or deny the presence of bees',
+    badges: ['Definitely Not Bees', 'Probably Safe', 'No Refunds'],
+    topReview: 'It was bees. I should have known. 5 stars though, the bees are nice.'
+  },
+  {
+    id: 'candle-001',
+    name: 'Candle That Smells Like Your Ex\'s Regret',
+    description: 'Our chemists have captured the essence of "they really messed up." Notes of missed opportunities, unanswered texts, and growing self-awareness. Burns for 40 hours of petty satisfaction.',
+    price: 49.99,
+    image: 'https://images.unsplash.com/photo-1602607434720-8a6e2a13c379?w=400',
+    category: 'Passive Aggressive Gifts',
+    reviews: 892347,
+    rating: 5.0,
+    deliveryTime: 'Arrives on their birthday (we know when it is)',
+    badges: ['Petty Approved', 'Healing Through Spite'],
+    topReview: 'Bought one for myself and my therapist. Both approve.'
+  },
+  {
+    id: 'book-001',
+    name: '500-Page Book About Procrastination (Coming Soon)',
+    description: 'We\'ll finish writing it eventually. Pre-order now and receive it sometime between tomorrow and never. Each chapter starts with "I\'ll write this later."',
+    price: 19.99,
+    image: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400',
+    category: 'Books Nobody Asked For',
+    reviews: 0,
+    rating: 0,
+    deliveryTime: 'Later',
+    topReview: 'Review coming soon...'
+  },
+  {
+    id: 'phone-001',
+    name: 'Smartphone But It\'s Just A Phone',
+    description: 'Revolutionary! A phone that only makes calls. No apps, no internet, no happiness. Just pure, unadulterated phone calls to people who won\'t answer anyway.',
+    price: 1299.99,
+    originalPrice: 1299.99,
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400',
+    category: 'Existential Electronics',
+    reviews: 42,
+    rating: 4.0,
+    deliveryTime: 'Call us to track... oh wait',
+    specifications: ['Makes calls', 'That\'s it', 'No, really', 'Stop asking'],
+    topReview: 'Finally I can call my mom without getting distracted. She still doesn\'t answer.'
+  },
+  {
+    id: 'wifi-001',
+    name: 'Wireless WiFi Finder (It\'s A Stick)',
+    description: 'This stick points in the general direction of WiFi. Accuracy not guaranteed. May also point at birds, clouds, existential dread, or your life choices.',
+    price: 89.99,
+    originalPrice: 289.99,
+    image: 'https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=400',
+    category: 'Existential Electronics',
+    reviews: 3847,
+    rating: 2.8,
+    deliveryTime: 'Follow the stick to find out',
+    specifications: ['Battery Life: Doesn\'t need batteries. It\'s a stick.', 'Range: However far you can throw it', 'Warranty: The stick will outlive us all'],
+    topReview: 'The stick pointed at my neighbor. He does have better WiFi.'
+  },
+  {
+    id: 'invisible-001',
+    name: 'Invisible Headphones (Truly Wireless)',
+    description: 'So wireless, so minimal, so invisible that they don\'t actually exist. Includes imaginary charging case and the confidence to pretend you\'re listening to music.',
+    price: 399.99,
+    originalPrice: 599.99,
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400',
+    category: 'Existential Electronics',
+    reviews: 1000000,
+    rating: 4.5,
+    deliveryTime: 'Check your ears. They might already be there.',
+    badges: ['Invisible', 'Weightless', 'Imaginary'],
+    topReview: 'The sound quality is exactly what you\'d expect from something that doesn\'t exist.'
+  },
+  {
+    id: 'glitter-001',
+    name: 'Glitter Bomb for Your Enemies',
+    description: 'Spring-loaded envelope that covers everything in biodegradable glitter. They\'ll be finding sparkles for years. Legal in most countries. Moral? That\'s between you and your conscience.',
+    price: 24.99,
+    image: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?w=400',
+    category: 'Passive Aggressive Gifts',
+    reviews: 458723,
+    rating: 4.9,
+    deliveryTime: 'Arrives before they see it coming',
+    warning: 'Glitter is forever. Like revenge.',
+    badges: ['Petty But Eco-Friendly', 'Sparkle of Chaos'],
+    topReview: 'My ex opened it in their car. The resale value dropped significantly.'
+  },
+  {
+    id: 'socks-001',
+    name: 'Single Sock (The Other One Is Out There Somewhere)',
+    description: 'Why do socks always disappear? We don\'t know. Here\'s a single sock. The matching one is sold separately and ships to a random address. Find it. This is a quest now.',
+    price: 7.99,
+    originalPrice: 15.98,
+    image: 'https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400',
+    category: 'Questionable Fashion',
+    reviews: 92834,
+    rating: 3.5,
+    deliveryTime: 'One sock now, one sock never',
+    topReview: 'I\'ve been searching for 3 years. I think I\'m getting close.'
+  },
+  {
+    id: 'decaf-001',
+    name: 'Decaf Energy Drink',
+    description: 'All the disappointment of decaf with the aggressive branding of an energy drink. Feel like you\'re about to have energy! Spoiler: you won\'t. Contains zero caffeine and maximum sadness.',
+    price: 5.99,
+    image: 'https://images.unsplash.com/photo-1527960471264-932f39eb5846?w=400',
+    category: 'Food & Beverage Confusion',
+    reviews: 2847,
+    rating: 2.1,
+    deliveryTime: 'Slowly. Very slowly.',
+    badges: ['No Caffeine', 'No Energy', 'No Point'],
+    topReview: 'I drank three and took a nap. Exactly as expected.'
+  },
+  {
+    id: 'plant-001',
+    name: 'Artificial Artificial Plant',
+    description: 'It\'s a fake plant... that looks like a fake plant. For people who want the aesthetic of poor life choices without the commitment. Never water it. Or do. It doesn\'t matter.',
+    price: 67.99,
+    originalPrice: 199.99,
+    image: 'https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=400',
+    category: 'Home & Kitchen Disasters',
+    reviews: 15234,
+    rating: 4.7,
+    deliveryTime: 'Artificially fast',
+    topReview: 'Finally, a fake plant that looks as dead inside as I feel.'
+  },
+  {
+    id: 'pasta-001',
+    name: 'Instant Noodles (10-Year Aged)',
+    description: 'Like fine wine, but it\'s instant ramen that\'s been aged in our warehouse for a decade. Complex notes of MSG, nostalgia, and questionable expiration dates. Still cooks in 3 minutes.',
+    price: 847.99,
+    image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400',
+    category: 'Food & Beverage Confusion',
+    reviews: 7,
+    rating: 4.3,
+    deliveryTime: 'Been waiting 10 years, what\'s a few more days?',
+    badges: ['Vintage', 'Aged to Perfection', 'Probably Fine'],
+    topReview: 'The packet of flavor dust has become sentient. We\'re friends now.'
+  },
+  {
+    id: 'time-001',
+    name: '25th Hour of the Day',
+    description: 'Gain an extra hour daily! Side effects may include time paradoxes, meeting yourself from yesterday, and confused calendar apps. Each purchase includes liability waiver.',
+    price: 9999.99,
+    image: 'https://images.unsplash.com/photo-1501139083538-0139583c060f?w=400',
+    category: 'Philosophical Purchases',
+    reviews: 12,
+    rating: 3.8,
+    deliveryTime: 'Yesterday and tomorrow simultaneously',
+    warning: 'Not responsible for tears in the space-time continuum',
+    topReview: 'Now I have 25 hours to waste instead of 24. Progress.'
+  },
+  {
+    id: 'chair-001',
+    name: 'Slightly Uncomfortable Chair',
+    description: 'Not uncomfortable enough to return, but not comfortable enough to enjoy. The perfect passive-aggressive office furniture. Builds character and back problems.',
+    price: 299.99,
+    originalPrice: 299.99,
+    image: 'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=400',
+    category: 'Home & Kitchen Disasters',
+    reviews: 84723,
+    rating: 3.0,
+    deliveryTime: 'Sits in your life forever',
+    specifications: ['Comfort Level: Meh', 'Lumbar Support: Theoretical', 'Return Policy: Why bother'],
+    topReview: 'It\'s fine. Everything is fine. This is fine.'
+  },
+  {
+    id: 'password-001',
+    name: 'Secure Password Written on Post-It Note',
+    description: 'Ultra-secure password "Password123!" professionally written on an official Post-It note. Frame it. Put it on your monitor. What could go wrong?',
+    price: 2.99,
+    image: 'https://images.unsplash.com/photo-1517842645767-c639042777db?w=400',
+    category: 'Existential Electronics',
+    reviews: 1000000,
+    rating: 5.0,
+    deliveryTime: 'Before the hackers arrive',
+    badges: ['Bank Approved*', '*Not actually approved by banks'],
+    topReview: 'My IT department has concerns but I\'ve never felt more secure.'
+  },
+  {
+    id: 'motivation-001',
+    name: 'Bottled Motivation (Empty)',
+    description: 'What\'s inside? The concept of motivation! Open it when you need that push. Warning: May contain trace amounts of disappointment and the realization that motivation comes from within.',
+    price: 19.99,
+    originalPrice: 59.99,
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400',
+    category: 'Self-Help That Doesn\'t',
+    reviews: 456789,
+    rating: 2.5,
+    deliveryTime: 'When you finally feel like it',
+    topReview: 'I opened it and felt a gentle breeze of nothingness. 10/10.'
+  },
+  {
+    id: 'parking-001',
+    name: 'Parking Spot in Heaven (Preorder)',
+    description: 'Reserve your eternal parking spot NOW! Premium location near the pearly gates. EV charging available. Terms and conditions apply in the afterlife.',
+    price: 777777.77,
+    image: 'https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=400',
+    category: 'Philosophical Purchases',
+    reviews: 0,
+    rating: 0,
+    deliveryTime: 'Upon arrival',
+    badges: ['Premium Location', 'Eternal Warranty'],
+    footnote: 'Existence of heaven not guaranteed. No refunds.',
+    topReview: 'Awaiting delivery confirmation...'
+  },
+  {
+    id: 'silence-001',
+    name: 'Awkward Silence (3 Minutes)',
+    description: 'For when conversations get too comfortable. Open this jar and release exactly 3 minutes of uncomfortable silence. Perfect for family dinners, dates, or corporate meetings.',
+    price: 12.99,
+    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
+    category: 'Passive Aggressive Gifts',
+    reviews: 73849,
+    rating: 4.6,
+    deliveryTime: '...',
+    warning: 'May cause existential thoughts and premature departure from social events',
+    topReview: 'Used at Thanksgiving. Best purchase I\'ve ever made.'
+  }
+]
+
+export const categories = [
+  { id: 'all', name: 'All Departments', icon: '🏠' },
+  { id: 'electronics', name: 'Existential Electronics', icon: '🔌' },
+  { id: 'home', name: 'Home & Kitchen Disasters', icon: '🏠' },
+  { id: 'food', name: 'Food & Beverage Confusion', icon: '🍕' },
+  { id: 'books', name: 'Books Nobody Asked For', icon: '📚' },
+  { id: 'fashion', name: 'Questionable Fashion', icon: '👔' },
+  { id: 'health', name: 'Health & Personal Despair', icon: '💊' },
+  { id: 'philosophy', name: 'Philosophical Purchases', icon: '🤔' },
+  { id: 'passive', name: 'Passive Aggressive Gifts', icon: '😏' },
+  { id: 'selfhelp', name: 'Self-Help That Doesn\'t', icon: '📈' },
+  { id: 'questionable', name: 'Questionable Purchases', icon: '❓' },
+]
+
+export const deliveryOptions = [
+  {
+    id: 'crime',
+    name: 'Amazone Crime',
+    time: '0.003 nanoseconds',
+    price: 'FREE',
+    description: 'Item arrives before you order it. Paradox not included.'
+  },
+  {
+    id: 'quantum',
+    name: 'Quantum Shipping',
+    time: 'Already there & not there',
+    price: '$4.99',
+    description: 'Package exists in superposition until observed'
+  },
+  {
+    id: 'yesterday',
+    name: 'Yesterday Delivery',
+    time: '-24 hours',
+    price: '$9.99',
+    description: 'Time travel surcharge applies. Grandfather paradox risk assumed by customer.'
+  },
+  {
+    id: 'teleport',
+    name: 'Teleportation Standard',
+    time: 'Instant',
+    price: '$2.99',
+    description: 'Item may arrive inside-out. Minor molecular rearrangement possible.'
+  },
+  {
+    id: 'drone',
+    name: 'Drone Swarm',
+    time: '30 seconds',
+    price: '$7.99',
+    description: '47 drones deliver your package piece by piece. Assembly required.'
+  },
+  {
+    id: 'pigeon',
+    name: 'Carrier Pigeon Premium',
+    time: '3-6 months',
+    price: '$0.99',
+    description: 'Pigeon may or may not survive the journey. Tracking unavailable.'
+  },
+  {
+    id: 'catapult',
+    name: 'Catapult Express',
+    time: 'Varies by distance',
+    price: '$15.99',
+    description: 'Delivery accuracy: ~30%. Not responsible for roof damage.'
+  },
+  {
+    id: 'free',
+    name: 'Free Shipping',
+    time: 'Never',
+    price: 'FREE',
+    description: 'Package begins journey but gives up halfway. Refund: Also never.'
+  }
+]
+
+export const fees = [
+  { name: 'Convenience Fee', amount: 47.00, reason: 'For the convenience of us taking your money' },
+  { name: 'Inconvenience Fee', amount: 23.00, reason: 'For the inconvenience this causes our warehouse gnomes' },
+  { name: 'Existence Tax', amount: 5.99, reason: 'For existing while ordering' },
+  { name: 'Box Opening Surcharge', amount: 12.00, reason: 'Only charged if you plan to open the box' },
+  { name: 'Digital Handling Fee', amount: 3.50, reason: 'Our servers get tired too' },
+  { name: 'Anti-Discount Adjustment', amount: 50.00, reason: 'You seemed too happy about the discount' },
+]
+
+export const paymentMethods = [
+  { id: 'exposure', name: 'Exposure', icon: '📸', description: 'For artists. We\'ll tell people about you.' },
+  { id: 'vibes', name: 'Good Vibes', icon: '✨', description: 'Payment in positive energy only.' },
+  { id: 'monopoly', name: 'Monopoly Money', icon: '🎲', description: 'From your childhood game. We\'ll know if it\'s fake.' },
+  { id: 'soul', name: 'Your Soul', icon: '👻', description: 'Subscribe for 15% off. Terms eternal.' },
+  { id: 'handshake', name: 'A Firm Handshake', icon: '🤝', description: 'Old school. We respect it.' },
+  { id: 'bitcoin', name: 'Bitcoin (from 2010)', icon: '₿', description: 'Time machine required.' },
+  { id: 'promise', name: 'Solemn Promise', icon: '🤞', description: 'Pinky swear you\'ll pay later.' },
+]
